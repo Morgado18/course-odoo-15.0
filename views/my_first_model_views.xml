@@ -1,0 +1,20 @@
+<?xml
+    version="1.0" encoding="utf-8"
+?>
+
+<odoo>
+    <record id="my_first_model_action" model="ir.actions.act_window">
+        <field name="name"> Meu primeiro modelo de Action </field>
+        <field name="res_model">my.first.model</field>
+        <field name="view_mode">tree,form</field>
+        <field name="domain">[]</field>
+        <field name="context">{}</field>
+    </record>
+
+    <menuitem
+    id="my_first_menu_item_root"
+    name="My first model"
+    action="my_first_model_action"
+    sequence="10"
+    />
+</odoo>
