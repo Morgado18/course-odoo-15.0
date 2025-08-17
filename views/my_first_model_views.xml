@@ -11,10 +11,15 @@
         <field name="context">{}</field>
     </record>
 
+    <record id="grupo_my_first_model_menu_root" model="res.groups">
+        <field name="name">Acessar meu primeuro menu</field>
+    </record>
+
     <menuitem
     id="my_first_menu_item_root"
     name="My first model"
     action="my_first_model_action"
+    groups="my_first_model.grupo_my_first_model_menu_root"
     sequence="10"
     />
 </odoo>
